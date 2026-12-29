@@ -40,6 +40,10 @@
 
       "shop.hero":"Wear the movement.",
       "shop.lede":"This is not merch, it is fuel. Enrique prints and sells all of this to help pay for his own racing, so every hoodie, tee and 3D print you buy puts another lap between him and Formula 1.",
+      "track.title":"20 UK Kart Circuits",
+      "track.desc":"Twenty UK kart circuits, raised in 3D and framed. 30 x 30 cm, ready to hang. £39 with free UK delivery.",
+      "track.btn":"Get the frame on Etsy",
+      "track.note":"Made to order in the UK.",
       "wear.title":"Hoodies & Tees",
       "wear.desc":"Black and white hoodies and tees. T07 on the front, Built, Not Given across the back. Worn by a family who means it.",
       "wear.soon":"Coming soon",
@@ -126,6 +130,10 @@
 
       "shop.hero":"Vista o movimento.",
       "shop.lede":"Isto não é produto, é combustível. O Enrique imprime e vende tudo isso pra ajudar a pagar as próprias corridas, então cada moletom, camiseta e impressão 3D que você compra coloca mais uma volta entre ele e a Fórmula 1.",
+      "track.title":"20 pistas de kart do Reino Unido",
+      "track.desc":"Vinte pistas de kart do Reino Unido em relevo 3D, já no quadro. 30 x 30 cm, pronto para pendurar. £39 com entrega grátis no Reino Unido.",
+      "track.btn":"Comprar o quadro na Etsy",
+      "track.note":"Feito sob encomenda no Reino Unido.",
       "wear.title":"Moletons e Camisetas",
       "wear.desc":"Moletons e camisetas preto e branco. T07 na frente, Built, Not Given nas costas. Vestido por uma família que leva a sério.",
       "wear.soon":"Em breve",
