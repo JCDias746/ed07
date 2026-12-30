@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;600;700&family=Saira+Condensed:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="ed07.css?v=20261108">
+<link rel="stylesheet" href="ed07.css?v=20261230">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -111,19 +111,86 @@
     <h1 data-reveal="2" data-i18n="shop.hero">Wear the movement.</h1>
     <p class="lede" data-reveal="3" data-i18n="shop.lede">This is not merch, it is fuel. Enrique prints and sells all of this to help pay for his own racing, so every hoodie, tee and 3D print you buy puts another lap between him and Formula 1.</p>
 
-    <!-- UK Kart Circuits frame -->
-    <section class="prod">
-      <div class="prod-media"><img src="assets/shop-uk-circuits.jpg" alt="Framed 3D print of 20 UK kart circuits, raised red tracks on a dark plate in a black frame"></div>
-      <div class="prod-copy">
-        <h2 data-i18n="track.title">20 UK Kart Circuits</h2>
-        <p data-i18n="track.desc">Twenty UK kart circuits, raised in 3D and framed. 30 x 30 cm, ready to hang. £39 with free UK delivery.</p>
-        <a class="btn btn-primary btn-lg" href="https://www.etsy.com/uk/listing/4651377818" target="_blank" rel="noopener" data-i18n="track.btn">Get the frame on Etsy</a>
-        <p class="pnote" data-i18n="track.note">Made to order in the UK.</p>
+    <p class="shop-note" data-reveal="3" data-i18n="shop.buynote">Free UK delivery. Tap a product to buy it safely on Etsy.</p>
+    <nav class="shop-filter" aria-label="Shop sections">
+      <button type="button" data-cat="all" aria-pressed="true" data-i18n="cat.all">All</button>
+      <button type="button" data-cat="karting" aria-pressed="false" data-i18n="cat.karting">Karting</button>
+      <button type="button" data-cat="clickers" aria-pressed="false" data-i18n="cat.clickers">Clickers</button>
+      <button type="button" data-cat="dragons" aria-pressed="false" data-i18n="cat.dragons">Dragons &amp; Dinosaurs</button>
+      <button type="button" data-cat="charms" aria-pressed="false" data-i18n="cat.charms">Bag Charms</button>
+      <button type="button" data-cat="kitchen" aria-pressed="false" data-i18n="cat.kitchen">Play Kitchen</button>
+      <button type="button" data-cat="home" aria-pressed="false" data-i18n="cat.home">Home &amp; Desk</button>
+      <button type="button" data-cat="pick3" aria-pressed="false" data-i18n="cat.pick3">Pick Any 3</button>
+    </nav>
+
+    <section class="shop-cat" id="karting" data-cat="karting">
+      <h2 data-i18n="cat.karting">Karting</h2>
+      <div class="shop-grid two">
+        <a class="item" href="https://www.etsy.com/uk/listing/4651377818" target="_blank" rel="noopener" data-shopify="20-uk-kart-circuits-frame"><span class="shot"><img src="assets/shop/20-uk-kart-circuits-frame.jpg" alt="20 UK Kart Circuits" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">20 UK Kart Circuits</span><span class="iprice">£39</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4638950860" target="_blank" rel="noopener" data-shopify="custom-kart-track-frame"><span class="shot"><img src="assets/shop/custom-kart-track-frame.jpg" alt="Your Kart Track in 3D" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Your Kart Track in 3D</span><span class="iprice"><small data-i18n="shop.from">from</small> £39</span></span></a>
+      </div>
+    </section>
+
+    <section class="shop-cat" id="clickers" data-cat="clickers">
+      <h2 data-i18n="cat.clickers">Clickers</h2>
+      <div class="shop-grid">
+        <a class="item" href="https://www.etsy.com/uk/listing/4651444368" target="_blank" rel="noopener" data-shopify="breakfast-clicker-set"><span class="shot"><img src="assets/shop/breakfast-clicker-set.jpg" alt="Breakfast Set of 5" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Breakfast Set of 5</span><span class="iprice">£17.99</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4571243245" target="_blank" rel="noopener" data-shopify="avocado-clicker"><span class="shot"><img src="assets/shop/avocado-clicker.jpg" alt="Avocado" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Avocado</span><span class="iprice"><small data-i18n="shop.from">from</small> £6.49</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4571245511" target="_blank" rel="noopener" data-shopify="fried-egg-clicker"><span class="shot"><img src="assets/shop/fried-egg-clicker.jpg" alt="Fried Egg" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Fried Egg</span><span class="iprice"><small data-i18n="shop.from">from</small> £6.49</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4571246153" target="_blank" rel="noopener" data-shopify="bacon-clicker"><span class="shot"><img src="assets/shop/bacon-clicker.jpg" alt="Bacon" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Bacon</span><span class="iprice"><small data-i18n="shop.from">from</small> £6.49</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4571247651" target="_blank" rel="noopener" data-shopify="cereal-bowl-clicker"><span class="shot"><img src="assets/shop/cereal-bowl-clicker.jpg" alt="Cereal Bowl" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Cereal Bowl</span><span class="iprice"><small data-i18n="shop.from">from</small> £6.49</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4571252423" target="_blank" rel="noopener" data-shopify="matcha-clicker"><span class="shot"><img src="assets/shop/matcha-clicker.jpg" alt="Matcha" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Matcha</span><span class="iprice"><small data-i18n="shop.from">from</small> £6.49</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4552120557" target="_blank" rel="noopener" data-shopify="heart-clickers"><span class="shot"><img src="assets/shop/heart-clickers.jpg" alt="Hearts, Set of 3" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Hearts, Set of 3</span><span class="iprice">£16.89</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4553512457" target="_blank" rel="noopener" data-shopify="emoji-clicker"><span class="shot"><img src="assets/shop/emoji-clicker.jpg" alt="Emoji" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Emoji</span><span class="iprice"><small data-i18n="shop.from">from</small> £6.49</span></span></a>
+      </div>
+    </section>
+
+    <section class="shop-cat" id="dragons" data-cat="dragons">
+      <h2 data-i18n="cat.dragons">Dragons &amp; Dinosaurs</h2>
+      <div class="shop-grid two">
+        <a class="item" href="https://www.etsy.com/uk/listing/4560501546" target="_blank" rel="noopener" data-shopify="articulated-dragon"><span class="shot"><img src="assets/shop/articulated-dragon.jpg" alt="The Dragon" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">The Dragon</span><span class="iprice"><small data-i18n="shop.from">from</small> £12.99</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4556768257" target="_blank" rel="noopener" data-shopify="t-rex-keychains"><span class="shot"><img src="assets/shop/t-rex-keychains.jpg" alt="T-Rex, Set of 3" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">T-Rex, Set of 3</span><span class="iprice"><small data-i18n="shop.from">from</small> £6.49</span></span></a>
+      </div>
+    </section>
+
+    <section class="shop-cat" id="charms" data-cat="charms">
+      <h2 data-i18n="cat.charms">Bag Charms</h2>
+      <div class="shop-grid">
+        <a class="item" href="https://www.etsy.com/uk/listing/4558248611" target="_blank" rel="noopener" data-shopify="dumpling-monsters"><span class="shot"><img src="assets/shop/dumpling-monsters.jpg" alt="Dumpling Monsters" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Dumpling Monsters</span><span class="iprice">£13.20</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4571274182" target="_blank" rel="noopener" data-shopify="gym-keychain-set"><span class="shot"><img src="assets/shop/gym-keychain-set.jpg" alt="Gym Set" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Gym Set</span><span class="iprice"><small data-i18n="shop.from">from</small> £9.09</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4607743158" target="_blank" rel="noopener" data-shopify="buttered-toast-charm"><span class="shot"><img src="assets/shop/buttered-toast-charm.jpg" alt="Buttered Toast" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Buttered Toast</span><span class="iprice"><small data-i18n="shop.from">from</small> £6.49</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4607742280" target="_blank" rel="noopener" data-shopify="chocolate-waffle-charm"><span class="shot"><img src="assets/shop/chocolate-waffle-charm.jpg" alt="Chocolate Waffle" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Chocolate Waffle</span><span class="iprice"><small data-i18n="shop.from">from</small> £6.49</span></span></a>
+      </div>
+    </section>
+
+    <section class="shop-cat" id="kitchen" data-cat="kitchen">
+      <h2 data-i18n="cat.kitchen">Play Kitchen</h2>
+      <div class="shop-grid">
+        <a class="item" href="https://www.etsy.com/uk/listing/4607677761" target="_blank" rel="noopener" data-shopify="play-food-pasta-set"><span class="shot"><img src="assets/shop/play-food-pasta-set.jpg" alt="Pasta You Can’t Eat" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Pasta You Can’t Eat</span><span class="iprice"><small data-i18n="shop.from">from</small> £22.09</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4607666089" target="_blank" rel="noopener" data-shopify="play-food-olive-oil"><span class="shot"><img src="assets/shop/play-food-olive-oil.jpg" alt="Pretend Olive Oil" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Pretend Olive Oil</span><span class="iprice"><small data-i18n="shop.from">from</small> £22.09</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4607676181" target="_blank" rel="noopener" data-shopify="play-food-fruit"><span class="shot"><img src="assets/shop/play-food-fruit.jpg" alt="Fruit You Can’t Eat" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Fruit You Can’t Eat</span><span class="iprice"><small data-i18n="shop.from">from</small> £10.39</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4607699698" target="_blank" rel="noopener" data-shopify="play-food-ice-lolly"><span class="shot"><img src="assets/shop/play-food-ice-lolly.jpg" alt="Ice Lolly" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Ice Lolly</span><span class="iprice">£14.29</span></span></a>
+      </div>
+    </section>
+
+    <section class="shop-cat" id="home" data-cat="home">
+      <h2 data-i18n="cat.home">Home &amp; Desk</h2>
+      <div class="shop-grid two">
+        <a class="item" href="https://www.etsy.com/uk/listing/4553533171" target="_blank" rel="noopener" data-shopify="built-not-given-desk-set"><span class="shot"><img src="assets/shop/built-not-given-desk-set.jpg" alt="Built, Not Given Desk Set" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Built, Not Given Desk Set</span><span class="iprice">£22.65</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4607745020" target="_blank" rel="noopener" data-shopify="fairy-house-tea-light-holder"><span class="shot"><img src="assets/shop/fairy-house-tea-light-holder.jpg" alt="Fairy House" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Fairy House</span><span class="iprice"><small data-i18n="shop.from">from</small> £12</span></span></a>
+      </div>
+    </section>
+
+    <section class="shop-cat" id="pick3" data-cat="pick3">
+      <h2 data-i18n="cat.pick3">Pick Any 3</h2>
+      <div class="shop-grid two">
+        <a class="item" href="https://www.etsy.com/uk/listing/4617255770" target="_blank" rel="noopener" data-shopify="pick-any-3-keychains"><span class="shot"><img src="assets/shop/pick-any-3-keychains.jpg" alt="Any 3 Keychains" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Any 3 Keychains</span><span class="iprice">£15.99</span></span></a>
+        <a class="item" href="https://www.etsy.com/uk/listing/4617244338" target="_blank" rel="noopener" data-shopify="pick-any-3-gift-bundle"><span class="shot"><img src="assets/shop/pick-any-3-gift-bundle.jpg" alt="Any 3 Gift Bundle" width="720" height="720" loading="lazy"></span><span class="cap"><span class="iname">Any 3 Gift Bundle</span><span class="iprice">£38.99</span></span></a>
       </div>
     </section>
 
     <!-- Wear -->
-    <section class="prod rev">
+    <section class="prod rev" data-cat="wear">
       <div class="prod-media"><img src="assets/etsy-wear/ED07-hoodie-white-back.jpg" alt="Enrique wearing the white Built, Not Given hoodie, logo across the back"></div>
       <div class="prod-copy">
         <h2 data-i18n="wear.title">Hoodies &amp; Tees</h2>
@@ -133,16 +200,6 @@
       </div>
     </section>
 
-    <!-- 3D Prints -->
-    <section class="prod">
-      <div class="prod-media"><img src="assets/shop-fidgets.jpg" alt="ED07 3D-printed fidget toys"></div>
-      <div class="prod-copy">
-        <h2 data-i18n="print.title">3D Prints</h2>
-        <p data-i18n="print.desc">Dragons, keychains and limited editions. Pieces of the journey, printed layer by layer.</p>
-        <a class="btn btn-primary btn-lg" href="https://ed07builtnotgiven.etsy.com" target="_blank" rel="noopener" data-i18n="shop.btn">Shop on Etsy</a>
-        <p class="pnote" data-i18n="shop.note">Printed and shipped on demand.</p>
-      </div>
-    </section>
   </div>
 </main>
 
@@ -195,6 +252,15 @@
   </div>
 </footer>
 
-<script src="ed07.js?v=20261229"></script>
+<script src="ed07.js?v=20261230"></script>
+<script>
+(function(){
+  var b=document.querySelectorAll('.shop-filter button'),c=document.querySelectorAll('.shop [data-cat]:not(button)');
+  b.forEach(function(x){x.addEventListener('click',function(){
+    b.forEach(function(y){y.setAttribute('aria-pressed',y===x)});
+    c.forEach(function(s){s.hidden=x.dataset.cat!=='all'&&s.dataset.cat!==x.dataset.cat});
+  })});
+})();
+</script>
 </body>
 </html>

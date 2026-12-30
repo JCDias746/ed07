@@ -38,6 +38,7 @@
       "jr.cta":"The journey so far. Now follow it, race by race.",
       "jr.cta.btn":"Race Chapters",
 
+      "cat.all":"All","shop.buynote":"Free UK delivery. Tap a product to buy it safely on Etsy.","shop.from":"from","cat.karting":"Karting","cat.clickers":"Clickers","cat.dragons":"Dragons & Dinosaurs","cat.charms":"Bag Charms","cat.kitchen":"Play Kitchen","cat.home":"Home & Desk","cat.pick3":"Pick Any 3",
       "shop.hero":"Wear the movement.",
       "shop.lede":"This is not merch, it is fuel. Enrique prints and sells all of this to help pay for his own racing, so every hoodie, tee and 3D print you buy puts another lap between him and Formula 1.",
       "track.title":"20 UK Kart Circuits",
@@ -128,6 +129,7 @@
       "jr.cta":"A jornada até aqui. Agora acompanhe, corrida a corrida.",
       "jr.cta.btn":"Capítulos de Corrida",
 
+      "cat.all":"Tudo","shop.buynote":"Entrega grátis no Reino Unido. Toque num produto para comprar com segurança na Etsy.","shop.from":"a partir de","cat.karting":"Karting","cat.clickers":"Clickers","cat.dragons":"Dragões e Dinossauros","cat.charms":"Chaveiros","cat.kitchen":"Cozinha de Brincar","cat.home":"Casa e Mesa","cat.pick3":"Escolha 3",
       "shop.hero":"Vista o movimento.",
       "shop.lede":"Isto não é produto, é combustível. O Enrique imprime e vende tudo isso pra ajudar a pagar as próprias corridas, então cada moletom, camiseta e impressão 3D que você compra coloca mais uma volta entre ele e a Fórmula 1.",
       "track.title":"20 pistas de kart do Reino Unido",

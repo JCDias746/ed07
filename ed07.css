@@ -192,6 +192,29 @@ body.nav-solid .nav{background:rgba(9,11,10,.95);border-bottom:1px solid var(--c
   .prod.rev .prod-media{order:0}
 }
 
+/* ---------- shop: product grid (same card language as Race Chapters) ---------- */
+.shop .shop-note{margin-top:14px;font-size:15px;font-weight:600}
+.shop-filter{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.shop-filter button{font-family:var(--fbody);font-weight:700;font-size:14px;color:var(--ink);background:none;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:11px 18px;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.shop-filter button:hover{border-color:var(--lime);color:var(--lime)}
+.shop-filter button[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:#06210A}
+.shop-cat{padding-top:clamp(44px,6vw,72px)}
+.shop-cat h2{font-size:clamp(2rem,4.5vw,3.2rem);text-transform:uppercase;margin-bottom:24px}
+.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 20px}
+.shop-grid.two{grid-template-columns:repeat(2,1fr)}
+.item .shot{display:block;aspect-ratio:1;overflow:hidden;border-radius:12px;background:var(--carbon);border:1px solid var(--carbon-line);transition:border-color .2s}
+.item .shot img{width:100%;height:100%;object-fit:cover;transition:transform .55s var(--ease)}
+.item:hover .shot{border-color:var(--lime)}
+.item:hover .shot img{transform:scale(1.04)}
+.item .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:13px}
+.item .iname{font-family:var(--fdisp);font-weight:800;text-transform:uppercase;font-size:1.4rem;line-height:1.05}
+.shop-grid.two .iname{font-size:1.8rem}
+.item:hover .iname{color:var(--lime)}
+.item .iprice{font-weight:700;font-size:15px;white-space:nowrap}
+.item .iprice small{font-weight:400;font-size:13px;color:var(--ink-soft)}
+.shop [hidden]{display:none}
+@media(max-width:860px){.shop-grid{grid-template-columns:repeat(2,1fr);gap:26px 14px}.item .cap{flex-direction:column;gap:4px}.shop-grid.two .iname,.item .iname{font-size:1.25rem}}
+
 /* ---------- partners band (home) — white marquee ---------- */
 .partners{background:#fff;overflow:hidden;padding:20px 0;position:relative}
 .partners-head{text-align:center;padding:14px 16px 20px;max-width:720px;margin:0 auto}
